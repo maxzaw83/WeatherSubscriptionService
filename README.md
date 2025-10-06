@@ -1,5 +1,4 @@
-# WeatherSubscriptionService
-Weather Subscription Service 
+
 # Weather Subscription Service
 
 This is a lightweight weather subscription service built with Azure Functions, as part of a take-home exercise.
